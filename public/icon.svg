@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 512 512" width="512" height="512">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0%" stop-color="#17202b"/>
+      <stop offset="55%" stop-color="#0b1017"/>
+      <stop offset="100%" stop-color="#06080b"/>
+    </linearGradient>
+    <linearGradient id="eqCyan" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#67f5ee"/>
+      <stop offset="100%" stop-color="#0d9488"/>
+    </linearGradient>
+    <linearGradient id="eqAmber" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#fde68a"/>
+      <stop offset="100%" stop-color="#d97706"/>
+    </linearGradient>
+    <linearGradient id="frame" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3b495c"/>
+      <stop offset="100%" stop-color="#1c2430"/>
+    </linearGradient>
+  </defs>
+  <rect width="512" height="512" rx="108" fill="url(#bg)"/>
+  <rect x="18" y="18" width="476" height="476" rx="92" fill="none" stroke="url(#frame)" stroke-width="6"/>
+  <!-- Corner hardware screws -->
+  <circle cx="72" cy="72" r="10" fill="#4a5568" stroke="#0c1016" stroke-width="3"/>
+  <circle cx="440" cy="72" r="10" fill="#4a5568" stroke="#0c1016" stroke-width="3"/>
+  <circle cx="72" cy="440" r="10" fill="#4a5568" stroke="#0c1016" stroke-width="3"/>
+  <circle cx="440" cy="440" r="10" fill="#4a5568" stroke="#0c1016" stroke-width="3"/>
+  <!-- 5-band Graphic EQ bars -->
+  <rect x="96" y="148" width="44" height="216" rx="22" fill="#090d12" stroke="#283240" stroke-width="4"/>
+  <rect x="104" y="216" width="28" height="140" rx="14" fill="url(#eqCyan)"/>
+  <rect x="92" y="206" width="52" height="22" rx="7" fill="#e2e8f0" stroke="#0f172a" stroke-width="4"/>
+
+  <rect x="166" y="148" width="44" height="216" rx="22" fill="#090d12" stroke="#283240" stroke-width="4"/>
+  <rect x="174" y="178" width="28" height="178" rx="14" fill="url(#eqCyan)"/>
+  <rect x="162" y="168" width="52" height="22" rx="7" fill="#e2e8f0" stroke="#0f172a" stroke-width="4"/>
+
+  <rect x="234" y="148" width="44" height="216" rx="22" fill="#090d12" stroke="#283240" stroke-width="4"/>
+  <rect x="242" y="246" width="28" height="110" rx="14" fill="url(#eqAmber)"/>
+  <rect x="230" y="236" width="52" height="22" rx="7" fill="#fef3c7" stroke="#0f172a" stroke-width="4"/>
+
+  <rect x="302" y="148" width="44" height="216" rx="22" fill="#090d12" stroke="#283240" stroke-width="4"/>
+  <rect x="310" y="194" width="28" height="162" rx="14" fill="url(#eqCyan)"/>
+  <rect x="298" y="184" width="52" height="22" rx="7" fill="#e2e8f0" stroke="#0f172a" stroke-width="4"/>
+
+  <rect x="372" y="148" width="44" height="216" rx="22" fill="#090d12" stroke="#283240" stroke-width="4"/>
+  <rect x="380" y="232" width="28" height="124" rx="14" fill="url(#eqAmber)"/>
+  <rect x="368" y="222" width="52" height="22" rx="7" fill="#fef3c7" stroke="#0f172a" stroke-width="4"/>
+
+  <!-- Wordmark -->
+  <text x="256" y="424" text-anchor="middle" font-family="system-ui, -apple-system, sans-serif" font-weight="800" font-size="44" letter-spacing="4" fill="#67f5ee">DSP<tspan fill="#f4b44a"> PRO</tspan></text>
+</svg>

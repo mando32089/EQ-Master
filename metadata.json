@@ -1,0 +1,6 @@
+{
+  "name": "GuyDspEQ PRO",
+  "description": "Digital Sound Console, 60-band Dual L/R Graphic EQ, Parametric EQ, Crossover, Multiband Dynamics, KTV, DJ Decks, RTA & Analog VU Audio Processor.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
